@@ -1,0 +1,5 @@
+# Configuração G.U.I.G.O
+watch_paths:
+  - "."
+output_dir: "./auto_doc/outputs"
+model_name: "llama3.2:3b"

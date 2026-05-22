@@ -1,0 +1,23 @@
+{
+  "project_name": "G.U.I.G.O Auto Doc",
+  "project_description": "Sistema de Documentação Automática com IA",
+  "watch_paths": ["./core", "./"],
+  "include_extensions": [".py", ".json", ".md"],
+  "exclude_patterns": [
+    "venv/*", ".venv/*", "__pycache__/*", "*.pyc", ".git/*",
+    "auto_doc/outputs/*", "auto_doc/knowledge_base/*",
+    "info_execucao.json", "relatorio_*.json"
+  ],
+  "output_path": "./auto_doc/outputs",
+  "output_settings": {
+    "base_path": "./auto_doc/outputs",
+    "versioned": true,
+    "max_versions": 5
+  },
+  "ai_settings": {
+    "ollama_enabled": true,
+    "kobold_enabled": false,
+    "ollama_url": "http://localhost:11434/api/generate",
+    "ollama_model": "phi4:14b"
+  }
+}
